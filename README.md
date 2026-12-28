@@ -2,7 +2,7 @@
 
 A frameless golden-spiral analog clock drawn directly on the GNOME desktop.
 
-![Golden Spiral Clock on the GNOME desktop](cover.png)
+<img src="cover.png" alt="Golden Spiral Clock on the GNOME desktop" width="300">
 
 ## Supported versions
 
