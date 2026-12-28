@@ -6,33 +6,28 @@ A frameless golden-spiral analog clock drawn directly on the GNOME desktop.
 
 ## Supported versions
 
-- Tested on GNOME 46 (X11) and GNOME 51.2 (Wayland, VM).
-- Declared for GNOME 46–51; versions 47–50 are untested.
+Tested on GNOME 46 (X11) and GNOME 51.2 (Wayland, VM). Declared for GNOME 46–51; versions 47–50 are untested.
 
 ## Install
 
+Run:
 ```bash
 gnome-extensions install --force golden-clock.zip
 ```
-
-Log out and back in, then enable the extension:
-
+Log out and back in, then enable it:
 ```bash
 gnome-extensions enable golden-clock@anu-env.github.io
 ```
 
 ## Settings
 
-Open settings with Extension Manager, or run:
-
+Open Extension Manager or run:
 ```bash
 gnome-extensions prefs golden-clock@anu-env.github.io
 ```
-
 - **Show Golden Spiral Clock** switches the clock on or off.
-- **Clock size** adjusts the width from 100 to 400 px (default 185 px).
-- Drag the clock to move it; its position is saved in
-  `~/.config/golden-spiral-clock-widget.json`.
+- **Clock size** sets the width from 100 to 400 px (default 185 px).
+- Drag the clock to move it; position is saved in `~/.config/golden-spiral-clock-widget.json`.
 - Light/dark colors follow the system color scheme.
 
 ## Uninstall
@@ -52,12 +47,10 @@ rm -f ~/.config/golden-spiral-clock-widget.json
 
 ## Troubleshooting
 
-If something goes wrong, check that the extension is enabled and collect logs:
-
+Check that it is enabled and collect logs:
 ```bash
 gnome-extensions info golden-clock@anu-env.github.io
-journalctl --user -b --no-pager -o short-iso | \
-  grep -iE 'golden-clock|JS ERROR' | tail -n 200 > ~/golden-clock.log
+journalctl --user -b --no-pager -o short-iso | grep -iE 'golden-clock|JS ERROR' | tail -n 200 > ~/golden-clock.log
 ```
 
 ## License
