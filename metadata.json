@@ -1,0 +1,15 @@
+{
+  "uuid": "golden-clock@anu-env.github.io",
+  "name": "Golden Spiral Clock",
+  "description": "Frameless golden-spiral clock drawn on the desktop (hidden when windows are open). Drag to move.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.golden-clock",
+  "version": 3
+}

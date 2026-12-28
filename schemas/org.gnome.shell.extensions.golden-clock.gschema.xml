@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.golden-clock" path="/org/gnome/shell/extensions/golden-clock/">
+    <key name="show-golden-clock" type="b">
+      <default>true</default>
+      <summary>Show Golden Spiral Clock</summary>
+      <description>Show the Golden Spiral Clock on the desktop when no windows are open.</description>
+    </key>
+    <key name="clock-size" type="i">
+      <default>185</default>
+      <range min="100" max="400"/>
+      <summary>Golden Spiral Clock size</summary>
+      <description>Width of the Golden Spiral Clock widget in pixels.</description>
+    </key>
+  </schema>
+</schemalist>
